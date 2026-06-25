@@ -1,0 +1,24 @@
+{
+  "name": "nodjs-poc",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@kubernetes/client-node": "^1.4.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.0.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "tsx": "^4.22.4"
+  }
+}
